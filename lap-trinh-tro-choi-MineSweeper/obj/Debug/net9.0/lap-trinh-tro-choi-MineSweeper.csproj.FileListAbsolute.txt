@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\bin\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.exe
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\bin\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.deps.json
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\bin\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.runtimeconfig.json
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\bin\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.dll
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\bin\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.pdb
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\obj\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\obj\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\obj\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\obj\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\obj\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.dll
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\obj\Debug\net9.0\refint\lap-trinh-tro-choi-MineSweeper.dll
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\obj\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.pdb
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\obj\Debug\net9.0\lap-trinh-tro-choi-MineSweeper.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\lap-trinh-tro-choi-MineSweeper\lap-trinh-tro-choi-MineSweeper\obj\Debug\net9.0\ref\lap-trinh-tro-choi-MineSweeper.dll
